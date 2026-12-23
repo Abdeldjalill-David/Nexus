@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" role="img" aria-labelledby="title desc">
+  <title id="title">Architecture NEXUS / GRAPH</title>
+  <desc id="desc">Flux depuis les archives HetRec vers la préparation, les modèles TransE et ComplEx, les artefacts et l'interface Gradio.</desc>
+  <rect width="860" height="360" rx="24" fill="#0B1020"/>
+  <g font-family="Arial, sans-serif" fill="#F8FAFC">
+    <text x="40" y="52" font-size="26" font-weight="700">NEXUS / GRAPH</text>
+    <text x="40" y="78" font-size="14" fill="#94A3B8">Pipeline de graphes de connaissances</text>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="38" y="118" width="150" height="92" rx="16" fill="#1E293B" stroke="#64748B"/>
+    <text x="113" y="155" fill="#F8FAFC" font-size="16" font-weight="700">1. Données</text>
+    <text x="113" y="180" fill="#CBD5E1" font-size="12">HetRec 2011</text>
+    <text x="113" y="199" fill="#94A3B8" font-size="11">Last.fm • MovieLens</text>
+
+    <rect x="225" y="118" width="150" height="92" rx="16" fill="#172554" stroke="#3B82F6"/>
+    <text x="300" y="155" fill="#F8FAFC" font-size="16" font-weight="700">2. Préparation</text>
+    <text x="300" y="180" fill="#CBD5E1" font-size="12">TSV • Split • Mapping</text>
+    <text x="300" y="199" fill="#93C5FD" font-size="11">seed = 42</text>
+
+    <rect x="412" y="112" width="150" height="48" rx="14" fill="#3B1D2D" stroke="#EC4899"/>
+    <text x="487" y="141" fill="#FCE7F3" font-size="15" font-weight="700">TransE</text>
+    <rect x="412" y="168" width="150" height="48" rx="14" fill="#3B1D2D" stroke="#EC4899"/>
+    <text x="487" y="197" fill="#FCE7F3" font-size="15" font-weight="700">ComplEx</text>
+
+    <rect x="599" y="118" width="150" height="92" rx="16" fill="#312E81" stroke="#818CF8"/>
+    <text x="674" y="155" fill="#F8FAFC" font-size="16" font-weight="700">3. Artefacts</text>
+    <text x="674" y="180" fill="#E0E7FF" font-size="12">4 × .npz</text>
+    <text x="674" y="199" fill="#A5B4FC" font-size="11">Embeddings 50D</text>
+  </g>
+  <g stroke="#64748B" stroke-width="3" fill="none">
+    <path d="M188 164H225"/>
+    <path d="M375 164H412"/>
+    <path d="M562 136H599"/>
+    <path d="M562 192H599"/>
+  </g>
+  <g fill="#64748B">
+    <path d="M225 164l-10-6v12z"/><path d="M412 164l-10-6v12z"/>
+    <path d="M599 136l-10-6v12z"/><path d="M599 192l-10-6v12z"/>
+  </g>
+  <rect x="310" y="258" width="440" height="70" rx="18" fill="#123B38" stroke="#14B8A6"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="530" y="288" fill="#CCFBF1" font-size="17" font-weight="700">4. Interface Gradio</text>
+    <text x="530" y="313" fill="#99F6E4" font-size="12">Recherche • voisins • prédiction • visualisation</text>
+  </g>
+  <path d="M674 210V233Q674 258 650 258H530" stroke="#64748B" stroke-width="3" fill="none"/>
+  <path d="M530 258l10-6v12z" fill="#64748B"/>
+</svg>

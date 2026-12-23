@@ -1,0 +1,40 @@
+name: Proposer une fonctionnalité
+description: Suggérer une amélioration utile au projet.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Décrivez le besoin et la manière dont cette proposition s'intègre à NEXUS / GRAPH.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problème ou besoin
+      description: Quelle difficulté cherchez-vous à résoudre ?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solution proposée
+      description: Décrivez le comportement souhaité ou votre idée.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives envisagées
+      description: Quelles autres solutions avez-vous considérées ?
+    validations:
+      required: false
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Périmètre concerné
+      options:
+        - label: Prétraitement des données
+        - label: TransE ou ComplEx
+        - label: Interface Gradio
+        - label: Documentation ou reproductibilité
+    validations:
+      required: false

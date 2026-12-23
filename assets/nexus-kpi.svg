@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="390" viewBox="0 0 860 390" role="img" aria-labelledby="title desc">
+  <title id="title">Résultats KPI NEXUS / GRAPH</title>
+  <desc id="desc">Comparaison MRR, Hits at 1, Hits at 3 et Hits at 10 pour TransE et ComplEx sur Last.fm et MovieLens.</desc>
+  <rect width="860" height="390" rx="24" fill="#F8FAFC"/>
+  <g font-family="Arial, sans-serif">
+    <text x="40" y="48" fill="#0F172A" font-size="24" font-weight="700">KPI de référence</text>
+    <text x="40" y="72" fill="#64748B" font-size="13">MRR et taux de réussite par rang</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="12">
+    <rect x="40" y="100" width="378" height="112" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="58" y="128" fill="#334155" font-size="16" font-weight="700">Last.fm</text>
+    <text x="58" y="154" fill="#64748B">ComplEx</text>
+    <text x="58" y="180" fill="#64748B">TransE</text>
+    <rect x="150" y="143" width="96" height="14" rx="7" fill="#E9D5FF"/>
+    <rect x="150" y="143" width="96" height="14" rx="7" fill="#7C3AED"/>
+    <rect x="150" y="169" width="63" height="14" rx="7" fill="#CBD5E1"/>
+    <rect x="150" y="169" width="63" height="14" rx="7" fill="#64748B"/>
+    <text x="260" y="154" fill="#7C3AED" font-weight="700">MRR 0,0450</text>
+    <text x="260" y="180" fill="#475569">MRR 0,0291</text>
+
+    <rect x="442" y="100" width="378" height="112" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="460" y="128" fill="#334155" font-size="16" font-weight="700">MovieLens</text>
+    <text x="460" y="154" fill="#64748B">ComplEx</text>
+    <text x="460" y="180" fill="#64748B">TransE</text>
+    <rect x="552" y="143" width="103" height="14" rx="7" fill="#E9D5FF"/>
+    <rect x="552" y="143" width="103" height="14" rx="7" fill="#7C3AED"/>
+    <rect x="552" y="169" width="61" height="14" rx="7" fill="#CBD5E1"/>
+    <rect x="552" y="169" width="61" height="14" rx="7" fill="#64748B"/>
+    <text x="668" y="154" fill="#7C3AED" font-weight="700">MRR 0,0103</text>
+    <text x="668" y="180" fill="#475569">MRR 0,0061</text>
+
+    <rect x="40" y="238" width="780" height="116" rx="18" fill="#0F172A"/>
+    <text x="64" y="270" fill="#94A3B8" font-size="13">MEILLEUR HITS@10</text>
+    <text x="64" y="316" fill="#FFFFFF" font-size="32" font-weight="700">9,63%</text>
+    <text x="64" y="338" fill="#C4B5FD" font-size="12">ComplEx • Last.fm</text>
+    <line x1="215" y1="272" x2="215" y2="330" stroke="#334155"/>
+    <text x="248" y="270" fill="#94A3B8" font-size="13">MEILLEUR HITS@1</text>
+    <text x="248" y="316" fill="#FFFFFF" font-size="32" font-weight="700">1,57%</text>
+    <text x="248" y="338" fill="#C4B5FD" font-size="12">ComplEx • Last.fm</text>
+    <line x1="400" y1="272" x2="400" y2="330" stroke="#334155"/>
+    <text x="432" y="270" fill="#94A3B8" font-size="13">ENTITÉS NEXUS</text>
+    <text x="432" y="316" fill="#FFFFFF" font-size="32" font-weight="700">173 991</text>
+    <text x="432" y="338" fill="#99F6E4" font-size="12">31 860 + 142 131</text>
+  </g>
+</svg>
